@@ -85,7 +85,7 @@
 <p align="center"><a href="https://github.com/ziadabbas19/original-pharma-crm"><b>EXPLORE REPOSITORY</b></a></p>
 </td>
 <td width="33%" valign="top">
-<p align="center"><a href="https://roastruth.com"><img width="65" src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Roastruth"/></a></p>
+<p align="center"><a href="https://roastruth.com"><img width="65" src="./assets/roastruth.png" alt="Roastruth logo"/></a></p>
 <h2 align="center">ROASTRUTH</h2>
 <p align="center"><sub>FOUNDER / ANONYMOUS Q&amp;A / PRODUCT</sub></p>
 <p align="center"><img width="210" src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,postgres,cloudflare&amp;theme=dark&amp;perline=6" alt="Roastruth stack"/></p>
