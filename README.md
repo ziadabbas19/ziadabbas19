@@ -66,7 +66,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <p align="center"><a href="https://zimos.co"><img width="65" src="./assets/zimos.svg" alt="Zimos logo"/></a></p>
 <h2 align="center">ZIMOS</h2>
 <p align="center"><sub>FOUNDER / SAAS / COMMERCE</sub></p>
@@ -75,7 +75,7 @@
 <ul><li>Merchant and platform dashboards</li><li>Website and storefront architecture</li><li>Commerce and business workflows</li></ul>
 <p align="center"><a href="https://zimos.co"><b>LIVE PLATFORM</b></a><br/><a href="https://github.com/ziadabbas19/zimos-frontend">Frontend</a> · <a href="https://github.com/ziadabbas19/zimos">Backend</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <p align="center"><a href="https://github.com/ziadabbas19/original-pharma-crm"><img width="65" src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt=".NET"/></a></p>
 <h2 align="center">ORIGINAL PHARMA</h2>
 <p align="center"><sub>ENTERPRISE CRM / FIELD FORCE</sub></p>
@@ -84,13 +84,22 @@
 <ul><li>Visit and field-force management</li><li>Geolocation and real-time workflows</li><li>Role-based access and mobile support</li></ul>
 <p align="center"><a href="https://github.com/ziadabbas19/original-pharma-crm"><b>EXPLORE REPOSITORY</b></a></p>
 </td>
+<td width="33%" valign="top">
+<p align="center"><a href="https://roastruth.com"><img width="65" src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Roastruth"/></a></p>
+<h2 align="center">ROASTRUTH</h2>
+<p align="center"><sub>FOUNDER / ANONYMOUS Q&amp;A / PRODUCT</sub></p>
+<p align="center"><img width="210" src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,postgres,cloudflare&amp;theme=dark&amp;perline=6" alt="Roastruth stack"/></p>
+<p>An anonymous Q&amp;A platform in Arabic and English. People send messages through a personal link, and owners answer privately or publish on a public profile.</p>
+<ul><li>Message links, inbox and replies</li><li>Public profiles and share cards</li><li>Admin console with two-step verification</li></ul>
+<p align="center"><a href="https://roastruth.com"><b>LIVE PLATFORM</b></a></p>
+</td>
 </tr>
 </table>
 <p align="center"><a href="https://github.com/ziadabbas19?tab=repositories">Explore all repositories</a></p>
 
 ### Product Showcase
 
-<p align="center"><a href="https://zimos.co"><b>Explore Zimos live</b></a> · <a href="https://github.com/ziadabbas19/zimos-frontend">Frontend</a> · <a href="https://github.com/ziadabbas19/original-pharma-crm">Explore the CRM</a></p>
+<p align="center"><a href="https://roastruth.com"><b>Explore Roastruth live</b></a> · <a href="https://zimos.co"><b>Explore Zimos live</b></a> · <a href="https://github.com/ziadabbas19/zimos-frontend">Frontend</a> · <a href="https://github.com/ziadabbas19/original-pharma-crm">Explore the CRM</a></p>
 
 <!-- Optional: add real, redacted product screenshots here. See INSTALL.md in the download. -->
 
@@ -113,16 +122,16 @@
 </tr>
 </table>
 
-**Currently building:** Zimos and enterprise software.  
+**Currently building:** Roastruth, Zimos and enterprise software.  
 **Exploring:** distributed systems, scalable architecture and better developer workflows.
 
 ## 06 / Currently Building & Exploring
 
 | Building | Exploring |
 |:---|:---|
-| Zimos — SaaS and commerce platform | Scalable architectures and distributed systems |
-| Enterprise applications and CRM | Backend performance and reliability |
-| Product workflows and developer tooling | Better deployment and testing practices |
+| Roastruth — anonymous Q&A platform | Scalable architectures and distributed systems |
+| Zimos — SaaS and commerce platform | Backend performance and reliability |
+| Enterprise applications and CRM | Better deployment and testing practices |
 
 ## 07 / Development Environment
 
